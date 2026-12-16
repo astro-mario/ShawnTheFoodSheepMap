@@ -24,7 +24,7 @@ function popupHtml(p) {
     <div>${meta(p)}</div>
     ${p.summary ? `<p>${esc(p.summary)}</p>` : ""}
     ${p.address ? `<div>${esc(p.address)}</div>` : ""}
-    <p><a href="${esc(post.link)}" target="_blank" rel="noopener">See the post</a> ·
+    <p><a href="${esc(post.link)}" target="_blank" rel="noopener">${/tiktok\.com/.test(post.link || "") ? "Watch the video" : "See the post"}</a> ·
        <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + " " + (p.address || "Houston"))}" target="_blank" rel="noopener">Directions</a></p>
   </div>`;
 }

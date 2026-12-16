@@ -1,636 +1,291 @@
 {
-  "updated": "2026-12-16T05:25:34+00:00",
+  "updated": "2026-12-16T06:30:00+00:00",
   "restaurants": [
     {
-      "id": "frosty-s-christmas-bar",
-      "name": "Frosty's Christmas Bar",
-      "address": "2106 Dallas St, Houston, TX 77003",
-      "cuisine": "Bar",
-      "price": null,
-      "summary": "Two-story Christmas bar in EaDo with three bars and a dance floor. Nov 21 - Dec 30, tickets needed.",
-      "lat": 29.7496152,
-      "lng": -95.3565606,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Df-sIT-NZj3",
-          "date": "2026-11-20",
-          "photo": null
-        },
-        {
-          "link": "https://www.instagram.com/p/Dg3rP6ctrZD",
-          "date": "2026-12-13",
-          "photo": "images/Dg3rP6ctrZD.jpg"
-        }
-      ]
-    },
-    {
-      "id": "julep",
-      "name": "Julep",
-      "address": "1919 Washington Ave, Houston, TX",
-      "cuisine": null,
-      "price": null,
-      "summary": "Listed as a top Christmas bar, decked out for the holidays with ornaments on the ceiling, Santa decor, and holiday drinks.",
-      "lat": 29.767533,
-      "lng": -95.3778952,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgyP8jZteQX",
-          "date": "2026-12-10",
-          "photo": "images/DgyP8jZteQX.jpg"
-        }
-      ]
-    },
-    {
-      "id": "johnny-s-gold-brick",
-      "name": "Johnny's Gold Brick",
-      "address": "2518 Yale St, Houston, TX",
-      "cuisine": null,
-      "price": null,
-      "summary": "Listed as a top Christmas bar, decked out for the holidays with ornaments on the ceiling, Santa decor, and holiday drinks.",
-      "lat": 29.8092194,
-      "lng": -95.3992501,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgyP8jZteQX",
-          "date": "2026-12-10",
-          "photo": "images/DgyP8jZteQX.jpg"
-        }
-      ]
-    },
-    {
-      "id": "nickel-city",
-      "name": "Nickel City",
-      "address": "2910 McKinney St, Houston, TX",
-      "cuisine": null,
-      "price": null,
-      "summary": "Listed as a top Christmas bar, decked out for the holidays with ornaments on the ceiling, Santa decor, and holiday drinks.",
-      "lat": 29.746961,
-      "lng": -95.3485025,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgyP8jZteQX",
-          "date": "2026-12-10",
-          "photo": "images/DgyP8jZteQX.jpg"
-        }
-      ]
-    },
-    {
-      "id": "the-toasted-coconut",
-      "name": "The Toasted Coconut",
-      "address": "1617 Richmond Ave, Houston, TX",
-      "cuisine": null,
-      "price": null,
-      "summary": "Listed as a top Christmas bar, decked out for the holidays with ornaments on the ceiling, Santa decor, and holiday drinks.",
-      "lat": 29.7341016,
-      "lng": -95.4002757,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgyP8jZteQX",
-          "date": "2026-12-10",
-          "photo": "images/DgyP8jZteQX.jpg"
-        }
-      ]
-    },
-    {
-      "id": "lei-low",
-      "name": "Lei Low",
-      "address": "6412 N Main St, Houston, TX",
-      "cuisine": null,
-      "price": null,
-      "summary": "Listed as a top Christmas bar, decked out for the holidays with ornaments on the ceiling, Santa decor, and holiday drinks.",
-      "lat": 29.808666,
-      "lng": -95.3892845,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgyP8jZteQX",
-          "date": "2026-12-10",
-          "photo": "images/DgyP8jZteQX.jpg"
-        }
-      ]
-    },
-    {
-      "id": "goka",
-      "name": "Goka",
-      "address": "3503 W Dallas St, 2nd floor, Houston, TX",
-      "cuisine": "Japanese-Mediterranean",
-      "price": null,
-      "summary": "Try the hummus, the hot stone rice bowl, and the crispy rice pancake with bluefin tartare; the handroll cart runs until 2 AM.",
-      "lat": null,
-      "lng": null,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DggLZyPtxax",
-          "date": "2026-12-03",
-          "photo": "images/DggLZyPtxax.jpg"
-        }
-      ]
-    },
-    {
-      "id": "kirkwood",
-      "name": "Kirkwood",
-      "address": "11720 Katy Fwy, Houston, TX",
-      "cuisine": null,
-      "price": null,
-      "summary": "Holiday menu standouts are the Lobster Thermidor, Lobster Bisque, and Beef Carpaccio (through Jan 4), plus the Gingerbread Espresso Martini (through Dec 31).",
-      "lat": 29.785317,
-      "lng": -95.5912788,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgdvsMfNCoI",
-          "date": "2026-12-02",
-          "photo": "images/DgdvsMfNCoI.jpg"
-        }
-      ]
-    },
-    {
-      "id": "spec-s",
-      "name": "Spec's",
-      "address": null,
-      "cuisine": null,
-      "price": null,
-      "summary": "Seasonal Crown Royal Pecan Pies are back for the holidays, a Southern classic with a whiskey twist.",
-      "lat": 29.7617952,
-      "lng": -95.4207773,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgJQ1pHNscV",
-          "date": "2026-11-25",
-          "photo": "images/DgJQ1pHNscV.jpg"
-        }
-      ]
-    },
-    {
-      "id": "loro-asian-smokehouse",
-      "name": "Loro Asian Smokehouse",
-      "address": "1001 W 11th St, Houston, TX 77008",
-      "cuisine": "Asian BBQ",
-      "price": null,
-      "summary": "Happy hour Mon-Fri 2-6pm: $5 frozen espresso martinis, $4 wonton chips, smoked wings. Also on Kirby.",
-      "lat": 29.790771,
-      "lng": -95.4074354,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DgGrD2Ctg4Y",
-          "date": "2026-11-23",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "little-bird",
-      "name": "Little Bird",
-      "address": "W 19th St & Durham Dr, Houston, TX 77008",
-      "cuisine": "Gulf Coast",
-      "price": null,
-      "summary": "Louisiana Gulf Coast food from Chef Graham Laborde: BBQ shrimp toast, crawfish bucatini and an oyster bar.",
-      "lat": 29.8031,
-      "lng": -95.4135,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Df3GDhCtgvA",
-          "date": "2026-11-17",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "goode-company-barbeque",
-      "name": "Goode Company Barbeque",
-      "address": null,
-      "cuisine": "BBQ",
-      "price": null,
-      "summary": "Home of the Brazos Bottom Pecan Pie. Limited holiday pie boxes through mid-December.",
-      "lat": 29.7269684,
-      "lng": -95.4182681,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Df0gA3xtpRq",
-          "date": "2026-11-16",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "rudy-t-s-diner",
-      "name": "Rudy T's Diner",
-      "address": "1510 Polk St, Houston, TX 77002",
-      "cuisine": "American",
-      "price": null,
-      "summary": "Retro diner inside the Toyota Center with burgers, melts, tenders and milkshakes.",
-      "lat": 29.7507473,
-      "lng": -95.3622315,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DfQdn9RNPzb",
-          "date": "2026-11-02",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "parkwood-american-grille",
-      "name": "Parkwood American Grille",
-      "address": "2131 W Parkwood Ave, Friendswood, TX 77546",
-      "cuisine": "American",
-      "price": null,
-      "summary": "Prime steaks and pastas with a strong seafood program: oysters, crudos and caviar lobster rolls.",
-      "lat": 29.4848947,
-      "lng": -95.2164519,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DfH8BgTNvf6",
-          "date": "2026-10-30",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "house-of-louie",
-      "name": "House of Louie",
-      "address": "1931 Fairview St, Houston, TX 77019",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "From Justin Yu and Bobby Heugel. Get the pici pasta and the fried lasagna.",
-      "lat": 29.7480177,
-      "lng": -95.3950547,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/De-QWlitufn",
-          "date": "2026-10-26",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "rivas-coffee-cocktails",
-      "name": "Rivas Coffee & Cocktails",
-      "address": "903 Studewood St, Houston, TX 77008",
-      "cuisine": "Latin",
-      "price": null,
-      "summary": "Coffee by day, cocktails by night in a Heights bungalow. Try the steak frites, fried fish and plantains.",
-      "lat": 29.7874881,
-      "lng": -95.3879828,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DeX0_JIt4yz",
-          "date": "2026-10-11",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "ciccio-s-pasta",
-      "name": "Ciccio's Pasta",
-      "address": "401 Franklin St, Houston, TX 77201",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "Fresh pasta rolled by hand every morning, at POST Houston and Conservatory Galleria.",
-      "lat": 29.7662235,
-      "lng": -95.3650002,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DeIR-SwN9bt",
-          "date": "2026-10-05",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "vinsanto-wine-bar",
-      "name": "VinSanto Wine Bar",
-      "address": "12525 Memorial Dr, Houston, TX 77024",
-      "cuisine": "Wine bar",
-      "price": null,
-      "summary": "Wine tasting room and bottle shop with weekly flights and happy hour every day 11am-5pm.",
-      "lat": 29.766139,
-      "lng": -95.553004,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Dd7UuZNNo2B",
-          "date": "2026-09-30",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "anthony-s-new-york-italian",
-      "name": "Anthony's New York Italian",
-      "address": "3748 Westheimer Rd, Houston, TX",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "Old-school Italian-American with huge portions. Try the Lobster Fra Diavolo and save room for cheesecake.",
-      "lat": 29.7417733,
-      "lng": -95.4402922,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DduO3CWt31I",
-          "date": "2026-09-25",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "rossa-room",
-      "name": "Rossa Room",
-      "address": "4564 Bissonnet St, Bellaire, TX 77401",
-      "cuisine": "Cocktail bar",
-      "price": null,
-      "summary": "Hidden lounge behind Rossa Gelato with a garden patio and wood-fired pizza.",
-      "lat": 29.7145572,
-      "lng": -95.4545202,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DdSMcwAtESv",
-          "date": "2026-09-14",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "eastwood-station",
-      "name": "Eastwood Station",
-      "address": "4109 McKinney St, Houston, TX 77003",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "Roman-style pizza, pasta and sandwiches served from a restored train caboose. Try the Tony B.",
-      "lat": 29.7423987,
-      "lng": -95.3375371,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DdCqCUpB6nP",
-          "date": "2026-09-08",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "mimo",
-      "name": "Mimo",
-      "address": "736 1/2 Telephone Rd, Houston, TX 77023",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "Seasonal menu and a strong wine list. The shrimp and the chocolate ice cream with cherries are must-orders.",
-      "lat": 29.7243531,
-      "lng": -95.3238111,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DcwtotyteBc",
-          "date": "2026-09-01",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "bar-angie",
-      "name": "Bar Angie",
-      "address": "1002 W 11th St Ste A, Houston, TX 77008",
-      "cuisine": "Cocktail bar",
-      "price": null,
-      "summary": "Small speakeasy above Angie's Pizza with great cocktails.",
-      "lat": 29.7904709,
-      "lng": -95.4071657,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Dco0CS8N7BZ",
-          "date": "2026-08-29",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "concrete-rose",
-      "name": "Concrete Rose",
-      "address": "1701 Commerce St, Houston, TX 77002",
-      "cuisine": "Cocktail bar",
-      "price": null,
-      "summary": "Mexican-American cocktail bar downtown. Happy hour Mon-Fri with 50% off bar bites and wine.",
-      "lat": 29.7632566,
-      "lng": -95.3587477,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DchRbnSNtuV",
-          "date": "2026-08-26",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "la-rosa",
-      "name": "La Rosa",
-      "address": "724 Telephone Rd, Houston, TX 77023",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "Tiny sandwich and gelato shop from the Mimo team. Get the mortadella panino.",
-      "lat": 29.7345428,
-      "lng": -95.3309446,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DccF0xPtMta",
-          "date": "2026-08-24",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "mercato-and-company",
-      "name": "Mercato and Company",
-      "address": "3642 University Blvd, Houston, TX 77005",
-      "cuisine": "Italian market",
-      "price": null,
-      "summary": "Italian market, cafe and deli in West U. Get the pistachio tiramisu.",
-      "lat": 29.7142897,
-      "lng": -95.409341,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DcZxB-fNhV0",
-          "date": "2026-08-23",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "osteria-di-mercato",
-      "name": "Osteria di Mercato",
-      "address": "3642 University Blvd #101, Houston, TX 77005",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "24-seat Italian spot in Rice Village. Do not miss the spaghetti, and reserve ahead.",
-      "lat": 29.7142897,
-      "lng": -95.409341,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DcMntNsNVPG",
-          "date": "2026-08-18",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "terry-black-s-barbecue",
-      "name": "Terry Black's Barbecue",
-      "address": "1329 N Shepherd Dr, Houston, TX 77008",
-      "cuisine": "BBQ",
-      "price": null,
-      "summary": "Central Texas-style BBQ: brisket, dino beef ribs and banana pudding.",
-      "lat": 29.7947649,
-      "lng": -95.4100619,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/DcBvsVStaYD",
-          "date": "2026-08-14",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "angie-s-pizza",
-      "name": "Angie's Pizza",
-      "address": "1002 W 11th St Ste A, Houston, TX 77008",
-      "cuisine": "Pizza",
-      "price": null,
-      "summary": "Wood-fired pizzas and handmade pastas from Chef Angelo Emiliani.",
-      "lat": 29.7904709,
-      "lng": -95.4071657,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Db_v8i5NIMG",
-          "date": "2026-08-13",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "polanquito",
-      "name": "Polanquito",
-      "address": "404 Shepherd Dr, Houston, TX 77007",
-      "cuisine": "Mexican",
-      "price": null,
-      "summary": "Family-owned spot for mole poblano, cochinita pibil and chilaquiles.",
-      "lat": 29.766219,
-      "lng": -95.4092925,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Db6mREWNrpz",
-          "date": "2026-08-11",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "la-griglia",
-      "name": "La Griglia",
-      "address": "2817 W Dallas St, Houston, TX 77019",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "One of the top 4 cheese wheel pastas in Houston.",
-      "lat": 29.7572102,
-      "lng": -95.3954116,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Db4DmukNNsh",
-          "date": "2026-08-10",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "bari-ristorante",
-      "name": "Bari Ristorante",
-      "address": "4444 Westheimer Rd, Houston, TX 77027",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "One of the top 4 cheese wheel pastas in Houston.",
-      "lat": 29.7434855,
-      "lng": -95.4536981,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Db4DmukNNsh",
-          "date": "2026-08-10",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "numero-28",
-      "name": "Numero 28",
-      "address": "3974 Westheimer Rd, Houston, TX 77027",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "One of the top 4 cheese wheel pastas in Houston.",
-      "lat": 29.7417891,
-      "lng": -95.4445798,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Db4DmukNNsh",
-          "date": "2026-08-10",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "lombardi-cucina",
-      "name": "Lombardi Cucina",
-      "address": "1101 Uptown Park Blvd Unit 18, Houston, TX 77056",
-      "cuisine": "Italian",
-      "price": null,
-      "summary": "One of the top 4 cheese wheel pastas in Houston.",
-      "lat": 29.7564979,
-      "lng": -95.4573364,
-      "posts": [
-        {
-          "link": "https://www.instagram.com/p/Db4DmukNNsh",
-          "date": "2026-08-10",
-          "photo": null
-        }
-      ]
-    },
-    {
-      "id": "charolais-by-austin-simmons",
-      "name": "Charolais by Austin Simmons",
-      "address": "1900 Hughes Landing Blvd Ste 350, Spring, TX 77380",
+      "id": "laurenzo-s-prime-rib",
+      "name": "Laurenzo's Prime Rib",
+      "address": "2333 W Holcombe Blvd, Houston, TX 77030",
       "cuisine": "Steakhouse",
       "price": null,
-      "summary": "Ranch-to-table Charolais-Wagyu steaks, plus a market to take the beef home.",
-      "lat": 30.1735,
-      "lng": -95.4655,
+      "summary": "Slow-roasted prime rib from the Ninfa's family. Also get the coconut shrimp and French dip.",
+      "lat": 29.7061131,
+      "lng": -95.4133514,
       "posts": [
         {
-          "link": "https://www.instagram.com/p/DbrJ02HtOvc",
-          "date": "2026-08-05",
+          "date": "2026-07-24",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7666198482390191390",
           "photo": null
         }
       ]
     },
     {
-      "id": "koyo-hand-roll-bar",
-      "name": "KOYO Hand Roll Bar",
-      "address": "1835 N Shepherd Dr, Houston, TX 77008",
-      "cuisine": "Sushi",
+      "id": "taste-of-texas",
+      "name": "Taste of Texas",
+      "address": "10505 Katy Fwy, Houston, TX",
+      "cuisine": "Steakhouse",
       "price": null,
-      "summary": "Fresh hand rolls from $5. Try the brown butter lobster roll.",
-      "lat": 29.8025292,
-      "lng": -95.4104702,
+      "summary": "Houston icon: part steakhouse, part Texas history museum. #2 on Yelp's Top 100 of 2026.",
+      "lat": 29.7827179,
+      "lng": -95.5568654,
       "posts": [
         {
-          "link": "https://www.instagram.com/p/Dboe-VNN_v4",
-          "date": "2026-08-04",
+          "date": "2026-01-22",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7598332746527739167",
           "photo": null
         }
       ]
     },
     {
-      "id": "the-audrey",
-      "name": "The Audrey",
-      "address": "1616 Post Oak Blvd, Houston, TX",
-      "cuisine": "American",
+      "id": "pistachio-s-coffee-shop",
+      "name": "Pistachio's Coffee Shop",
+      "address": "9406 Gaylord Dr #700, Houston, TX",
+      "cuisine": "Coffee",
       "price": null,
-      "summary": "Old Hollywood-style restaurant. Order the Black Truffle Hamachi.",
-      "lat": 29.750732,
-      "lng": -95.4612521,
+      "summary": "Bright Memorial cafe. His favorite: the pistachio latte.",
+      "lat": 29.7813402,
+      "lng": -95.5341722,
       "posts": [
         {
-          "link": "https://www.instagram.com/p/DbjhqOVtzW1",
-          "date": "2026-08-02",
+          "date": "2025-10-03",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7557119723469655326",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "sao-lao-thai-cafe",
+      "name": "Sao Lao Thai Cafe",
+      "address": "5013 N Shepherd Dr, Houston, TX",
+      "cuisine": "Thai",
+      "price": null,
+      "summary": "Houston's best-kept secret for Lao and Thai food.",
+      "lat": 29.8398319,
+      "lng": -95.4112601,
+      "posts": [
+        {
+          "date": "2025-08-18",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7539731619335228702",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "barbacana",
+      "name": "Barbacana",
+      "address": "907 Franklin St, Houston, TX 77002",
+      "cuisine": "Mexican",
+      "price": null,
+      "summary": "Tasting menu from Chef Christian Hernandez. Every course rooted in Houston's flavors.",
+      "lat": 29.763563,
+      "lng": -95.3608003,
+      "posts": [
+        {
+          "date": "2025-05-25",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7508419279759363358",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "the-list",
+      "name": "The List",
+      "address": "201 Roberts St, Houston, TX 77003",
+      "cuisine": "Coffee",
+      "price": null,
+      "summary": "East End coffee shop, record store, bookstore, vintage shop and bar in one.",
+      "lat": 29.75096,
+      "lng": -95.340436,
+      "posts": [
+        {
+          "date": "2025-05-24",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7508130037665729822",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "maximo",
+      "name": "Maximo",
+      "address": "6119 Edloe St, Houston, TX",
+      "cuisine": "Mexican",
+      "price": null,
+      "summary": "One of Houston's best Mexican restaurants, with a $45 tasting menu.",
+      "lat": 29.730661,
+      "lng": -95.4334481,
+      "posts": [
+        {
+          "date": "2025-04-26",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7497650730921135390",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "nobie-s",
+      "name": "Nobie's",
+      "address": "2048 Colquitt St, Houston, TX",
+      "cuisine": "New American",
+      "price": null,
+      "summary": "One of his top 10 Houston restaurants of all time.",
+      "lat": 29.7353635,
+      "lng": -95.4100946,
+      "posts": [
+        {
+          "date": "2025-04-22",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7495936691174231327",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "kefita-coffee",
+      "name": "Kefita Coffee",
+      "address": "2506 La Branch St, Houston, TX 77004",
+      "cuisine": "Coffee",
+      "price": null,
+      "summary": "Houston's only Ethiopian coffee shop.",
+      "lat": 29.7433312,
+      "lng": -95.3697002,
+      "posts": [
+        {
+          "date": "2025-03-30",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7487389378168376606",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "talespin-pizza",
+      "name": "Talespin Pizza",
+      "address": "11300 Katy Fwy, Houston, TX 77043",
+      "cuisine": "Pizza",
+      "price": null,
+      "summary": "Some of the best pizza he has had in his life.",
+      "lat": 29.785297,
+      "lng": -95.581734,
+      "posts": [
+        {
+          "date": "2025-03-04",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7478026611904793887",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "bludorn",
+      "name": "Bludorn",
+      "address": "807 Taft St, Houston, TX",
+      "cuisine": "New American",
+      "price": null,
+      "summary": "Michelin Guide pick in Montrose from Chef Aaron Bludorn.",
+      "lat": 29.7588605,
+      "lng": -95.3856701,
+      "posts": [
+        {
+          "date": "2024-12-24",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7452037171642420511",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "street-to-kitchen",
+      "name": "Street to Kitchen",
+      "address": "5401 Jefferson St, Houston, TX",
+      "cuisine": "Thai",
+      "price": null,
+      "summary": "Houston's only Thai restaurant on the Michelin Guide.",
+      "lat": 29.7304895,
+      "lng": -95.3204445,
+      "posts": [
+        {
+          "date": "2024-12-18",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7449540952185720094",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "hamsa",
+      "name": "Hamsa",
+      "address": "5555 Morningside Dr, Houston, TX",
+      "cuisine": "Israeli",
+      "price": null,
+      "summary": "His #1 in a week of Houston restaurant rankings.",
+      "lat": 29.7162524,
+      "lng": -95.4148321,
+      "posts": [
+        {
+          "date": "2023-12-24",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7316302354469473578",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "moon-tower-inn",
+      "name": "Moon Tower Inn",
+      "address": "3004 Canal St, Houston, TX",
+      "cuisine": "Bar",
+      "price": null,
+      "summary": "East End beer garden with wild game hot dogs. #3 in his weekly ranking.",
+      "lat": 29.7543105,
+      "lng": -95.3409715,
+      "posts": [
+        {
+          "date": "2023-12-24",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7316302354469473578",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "truth-bbq",
+      "name": "Truth BBQ",
+      "address": "110 S Heights Blvd, Houston, TX",
+      "cuisine": "BBQ",
+      "price": null,
+      "summary": "On his top 5 Houston restaurants list.",
+      "lat": 29.7690291,
+      "lng": -95.3976625,
+      "posts": [
+        {
+          "date": "2022-12-30",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7183012012698537262",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "gypsy-poet",
+      "name": "Gypsy Poet",
+      "address": "2404 Austin St, Houston, TX",
+      "cuisine": "Pizza",
+      "price": null,
+      "summary": "On his top 5 Houston restaurants list.",
+      "lat": 29.744173,
+      "lng": -95.3703476,
+      "posts": [
+        {
+          "date": "2022-12-30",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7183012012698537262",
+          "photo": null
+        }
+      ]
+    },
+    {
+      "id": "aga-s-restaurant",
+      "name": "Aga's Restaurant",
+      "address": "11842 Wilcrest Dr, Houston, TX",
+      "cuisine": "South Asian",
+      "price": null,
+      "summary": "His pick for the best South Asian restaurant in Houston.",
+      "lat": 29.6491714,
+      "lng": -95.567545,
+      "posts": [
+        {
+          "date": "2022-11-29",
+          "link": "https://www.tiktok.com/@shawnthefoodsheep/video/7171540302233324846",
           "photo": null
         }
       ]

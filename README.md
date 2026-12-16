@@ -1,9 +1,12 @@
 # Houston Food Map
 
-**Live map:** https://astro-mario.github.io/HangryHoustonianMap/
+**Live map:** https://astro-mario.github.io/ShawnTheFoodSheepMap/
 
-A map of every restaurant that [@hangryhoustonian](https://instagram.com/hangryhoustonian)
-recommends on Instagram. It updates by itself every day.
+A map of the restaurants that [@shawnthefoodsheep](https://instagram.com/shawnthefoodsheep)
+recommends. It updates by itself every day.
+
+The first places came from public TikTok captions of the same posts (each place links to its video).
+New Instagram posts are added every day once `FEED_URL` is set.
 
 ## How it works
 
@@ -50,9 +53,8 @@ The script can get posts in three ways. It picks the first one that is set up:
 2. **Business Discovery (official).** Used when the secret `INSTAGRAM_LOOKUP_TOKEN`
    is set. It uses *your own* Instagram account to read the influencer's public
    posts, up to the last 50. See "Add the last 50 posts" below.
-3. **RSS feed (default).** Used when there is no Instagram token. Today this is
-   an [rss.app](https://rss.app) feed of @hangryhoustonian. To use another
-   feed, set the repository variable `FEED_URL`. An RSS feed only shows the
+3. **RSS feed (default).** Used when there is no Instagram token. Set the repository variable `FEED_URL` to an
+   [rss.app](https://rss.app) feed of @shawnthefoodsheep. With no feed, only pasted posts are read. An RSS feed only shows the
    newest few posts, and it cannot go back in time.
 
 All ways give the same kind of post list, so nothing else changes when you switch.
@@ -188,9 +190,9 @@ All are optional, except `ANTHROPIC_API_KEY`.
 | `INSTAGRAM_ACCESS_TOKEN` | (none) | If set, read posts from the Instagram API. |
 | `INSTAGRAM_LOOKUP_TOKEN` | (none) | If set, read posts with Business Discovery (your own account). |
 | `INSTAGRAM_LOOKUP_ACCOUNT_ID` | (none) | Your own Instagram professional account id. Needed with the token above. |
-| `INFLUENCER_USERNAME` | `hangryhoustonian` | Whose posts Business Discovery reads. |
+| `INFLUENCER_USERNAME` | `shawnthefoodsheep` | Whose posts Business Discovery reads. |
 | `INSTAGRAM_MAX_POSTS` | `50` | How many recent posts to read from either Instagram API. |
-| `FEED_URL` | the rss.app feed | RSS feed to read when there is no Instagram token. |
+| `FEED_URL` | (none) | RSS feed to read when there is no Instagram token. |
 | `CITY` | `Houston, TX` | City used to find addresses and filter posts. |
 | `CLAUDE_MODEL` | `claude-haiku-5-5` | Claude model that reads the posts. |
 | `GOOGLE_MAPS_KEY` (variable) | (none) | If set, the map is Google Maps. See "Use Google Maps". |

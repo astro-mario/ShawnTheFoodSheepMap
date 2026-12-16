@@ -50,13 +50,13 @@ INSTAGRAM_ACCESS_TOKEN = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "")
 INSTAGRAM_MAX_POSTS = int(os.environ.get("INSTAGRAM_MAX_POSTS") or "50")
 INSTAGRAM_LOOKUP_TOKEN = os.environ.get("INSTAGRAM_LOOKUP_TOKEN", "")
 INSTAGRAM_LOOKUP_ACCOUNT_ID = os.environ.get("INSTAGRAM_LOOKUP_ACCOUNT_ID", "")
-INFLUENCER_USERNAME = os.environ.get("INFLUENCER_USERNAME") or "hangryhoustonian"
+INFLUENCER_USERNAME = os.environ.get("INFLUENCER_USERNAME") or "shawnthefoodsheep"
 GRAPH_API = "https://graph.facebook.com/v23.0"
 EXTRA_POSTS_FILE = ROOT / "data" / "extra_posts.txt"
-FEED_URL = os.environ.get("FEED_URL") or "https://rss.app/feeds/yalyVI7SA2C10Pz3.xml"
+FEED_URL = os.environ.get("FEED_URL", "")  # set the FEED_URL variable to an rss.app feed of the influencer
 CITY = os.environ.get("CITY", "Houston, TX")
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
-USER_AGENT = "hou-food-map/2.0 (github.com/astro-mario/HangryHoustonianMap)"
+USER_AGENT = "hou-food-map/2.0 (github.com/astro-mario/ShawnTheFoodSheepMap)"
 
 # ------------------------------------------------------------ small helpers --
 
@@ -145,6 +145,9 @@ def get_online_posts() -> list[dict]:
     if INSTAGRAM_LOOKUP_TOKEN:
         log(f"1. Getting @{INFLUENCER_USERNAME}'s posts with Business Discovery")
         return read_business_discovery(INSTAGRAM_LOOKUP_TOKEN, INSTAGRAM_LOOKUP_ACCOUNT_ID)
+    if not FEED_URL:
+        log("1. No FEED_URL set, so no online posts. Only pasted posts are read.")
+        return []
     log(f"1. Getting posts from the RSS feed: {FEED_URL}")
     try:
         return read_feed(http_get(FEED_URL))
