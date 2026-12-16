@@ -1,17 +1,17 @@
-/* Look: bright, warm and playful, like the @hangryhoustonian feed.
+/* Look: calm and editorial, like @shawnthefoodsheep ("Not a critic, a curator").
    Change the colors here and the whole page follows. */
 :root {
-  --chili: #e8432e;      /* main color: hot-sauce red */
-  --chili-dark: #b92d1c;
-  --gold: #ffc23d;       /* sparkle yellow */
-  --cream: #fff6ea;      /* page background */
-  --ink: #2a1712;        /* text and outlines */
-  --muted: #7a5f55;
-  --line: #2a1712;
-  --radius: 16px;
-  --pop: 3px 3px 0 var(--ink); /* "sticker" shadow */
-  --head: "Bricolage Grotesque", system-ui, sans-serif;
-  --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --chili: #2f5d4a;      /* main color: deep sage green */
+  --chili-dark: #1f4335;
+  --gold: #e9dccb;       /* oat / wool */
+  --cream: #f7f1ed;      /* page background: warm paper */
+  --ink: #1f2a24;        /* text and outlines */
+  --muted: #6b6a60;
+  --line: #d9cfc3;
+  --radius: 8px;
+  --pop: 0 1px 2px rgba(31,42,36,.08), 0 4px 14px rgba(31,42,36,.06); /* soft shadow */
+  --head: "Fraunces", Georgia, serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -105,4 +105,32 @@ main { flex: 1; display: grid; grid-template-columns: 390px 1fr; min-height: 0; 
 @media (max-width: 760px) and (max-height: 700px) {
   .popup img { max-height: 80px; }
   .popup p:not(:last-child) { -webkit-line-clamp: 2; }
+}
+
+/* Editorial look: thin lines and soft shadows instead of thick "sticker" outlines. */
+header { border-bottom: 1px solid var(--chili-dark); }
+h1 { font-weight: 600; letter-spacing: -.01em; }
+header p { color: #dfe9e3; font-style: italic; }
+header a { color: #fff; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.spark { transform: none; }
+.controls input, .controls select, .controls button { border: 1px solid var(--line); box-shadow: none; }
+.controls button { background: var(--gold); color: var(--ink); }
+#list { border-right: 1px solid var(--line); }
+#count { letter-spacing: .12em; }
+.card { border: 1px solid var(--line); box-shadow: var(--pop); }
+.card:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(31,42,36,.12); }
+.card.active { background: #fff; box-shadow: inset 3px 0 0 var(--chili), var(--pop); }
+.card h2 { font-weight: 600; font-size: 1.15rem; }
+.card .meta:not(:empty), .popup h3 + div:not(:empty) { background: transparent; color: var(--chili); border: 1px solid var(--chili); text-transform: uppercase; letter-spacing: .08em; font-size: .66rem; }
+.card p { color: #4a4a42; }
+.leaflet-popup-content-wrapper, .gm-style .gm-style-iw-c { border: 1px solid var(--line); box-shadow: 0 8px 24px rgba(31,42,36,.15); }
+.leaflet-popup-tip { border: 1px solid var(--line); }
+.leaflet-bar { border: 1px solid var(--line) !important; box-shadow: var(--pop); }
+.popup h3 { font-weight: 600; }
+.popup p:last-child a { border: 1px solid var(--chili); }
+.popup p:last-child a + a { border-color: var(--line); }
+@media (max-width: 760px) {
+  header { border-bottom-width: 1px; }
+  .controls input, .controls select { box-shadow: none; }
+  #toggle { box-shadow: 0 6px 18px rgba(31,42,36,.25); background: var(--chili); color: #fff; border-color: var(--chili-dark); }
 }
